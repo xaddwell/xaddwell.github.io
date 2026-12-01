@@ -681,6 +681,23 @@ span.chip.chip--muted {
     margin-left: 0.05em;
 }
 
+.name-pl__role {
+    margin-left: 0.18em;
+    padding: 0 0.3em;
+    border-radius: 4px;
+    background: var(--accent);
+    color: #ffffff;
+    font-size: 0.6em;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    vertical-align: super;
+}
+
+.publication-list li:hover {
+    position: relative;
+    z-index: 5;
+}
+
 .name-pl::after {
     content: attr(data-tip);
     position: absolute;
