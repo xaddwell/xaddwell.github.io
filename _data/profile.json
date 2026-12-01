@@ -47,8 +47,8 @@
             { "text": "KDD'26", "url": "https://arxiv.org/abs/2512.10402" },
             { "text": "TIFS'26", "url": "https://ieeexplore.ieee.org/document/11296926" },
             { "text": "ICML'26", "url": "https://arxiv.org/abs/2605.14587" },
-            { "text": "AAAI'27 Submission (Data Poisoning)", "url": "https://arxiv.org/abs/2610.01367" },
-            { "text": "AAAI'27 Submission (PRISM)", "url": "" },
+            { "text": "Submission (Data Poisoning)", "url": "https://arxiv.org/abs/2610.01367" },
+            { "text": "Submission (PRISM)", "url": "" },
             { "text": "KDD'27 Submission", "url": "https://arxiv.org/abs/2607.26099" }
           ]
         },
@@ -117,7 +117,7 @@
             { "text": "CCS'26", "url": "https://arxiv.org/abs/2605.05271" },
             { "text": "TDSC'26", "url": "https://arxiv.org/abs/2412.18123" },
             { "text": "EMNLP'26 Findings", "url": "https://arxiv.org/abs/2608.22248" },
-            { "text": "AAAI'27 Submission", "url": "https://arxiv.org/abs/2604.25562" },
+            { "text": "Submission", "url": "https://arxiv.org/abs/2604.25562" },
             { "text": "Submission (T2I Content Safety)", "url": "" }
           ]
         }
