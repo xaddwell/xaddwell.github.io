@@ -73,7 +73,7 @@
           "label": "Agent Security",
           "links": [
             { "text": "ICML'26", "url": "https://openreview.net/forum?id=Ra0pui9HXF" },
-            { "text": "AAAI'27 Submission", "url": "https://arxiv.org/abs/2609.02564" },
+            { "text": "AAAI'27", "url": "https://arxiv.org/abs/2609.02564" },
             { "text": "Survey (Self-Evolving)", "url": "https://xaddwell.github.io/Awesome-Self-Evolving-Agent-Safety/" },
             { "text": "Report", "url": "https://github.com/xaddwell/awesome-openclaw-security" }
           ]
@@ -106,7 +106,7 @@
             { "text": "ICME'26", "url": "https://nesa.zju.edu.cn/download/icme2026__camera.pdf" },
             { "text": "KDD'26 Oral", "url": "https://arxiv.org/pdf/2507.07056" },
             { "text": "ICML'26", "url": "https://openreview.net/forum?id=1BLni5Uxsd" },
-            { "text": "AAAI'27 Submission", "url": "https://arxiv.org/abs/2609.02553" },
+            { "text": "AAAI'27", "url": "https://arxiv.org/abs/2609.02553" },
             { "text": "Submission (Audio DeepFake Detection)", "url": "" },
             { "text": "Submission (Prompt Copyright)", "url": "" }
           ]
@@ -125,6 +125,7 @@
     }
   ],
   "news": [
+    "*2026.12*: Two papers were accepted by AAAI 2027, congratulations to all collaborators!",
     "*2026.10*: I was awarded the 2025-2026 National Scholarship for Graduate Students at Zhejiang University!",
     "*2026.08*: Our survey on [Safety in Self-Evolving Agents](https://xaddwell.github.io/Awesome-Self-Evolving-Agent-Safety/) is online!",
     "*2026.08*: Our [PoisonLoRA](https://github.com/xaddwell/PoisonLoRA) was selected as the Best Poster at CCSC 2026!",
@@ -154,6 +155,8 @@
   ],
   "publications_note": "($^\\star$ denotes equal contribution; first/co-first-author papers are listed first) / Full list in [Google Scholar](https://scholar.google.com/citations?user=Z7SkCL8AAAAJ)",
   "publications": [
+    " [A Finger on the Scale: Covert Policy Steering through Agentic Skills](https://arxiv.org/abs/2609.02564), Jiarui Li $^\\star$, **Jiahao Chen**$^\\star$, Chunyi Zhou, Yuwen Pu, Oubo Ma, Zhou Feng, Chunqiang Hu, Shouling Ji, AAAI 2027. [CCF-A] [TH-A] [CORE-A*]",
+    " [The Shape of Ownership: Verifying LLM Provenance through Semantic Structures](https://arxiv.org/abs/2609.02553), Zhongrui Sun $^\\star$, **Jiahao Chen**$^\\star$, Oubo Ma, Yuwen Pu, Zhou Feng, Haibo Hu, Shouling Ji, AAAI 2027. [CCF-A] [TH-A] [CORE-A*]",
     " [Beyond Over-Refusal: Defending Indirect Prompt Injection via Latent Instruction Manifolds](https://arxiv.org/abs/2608.22248), **Jiahao Chen**, Rui Yin, Xinfeng Li, Qianli Ma, Tianyu Du, Zhihui Fu, Jun Wang, Zhaoxiang Wang, Shouling Ji, EMNLP 2026 Findings. [CCF-B] [TH-A] [CORE-A*] [Code](https://github.com/xaddwell/AEGIS)",
     " [Customization under Fire: Plugin Poisoning in Text-to-Image Ecosystem](https://arxiv.org/abs/2606.09151), **Jiahao Chen**, Xing He, Yong Yang, Xinfeng Li, Chunyi Zhou, Junhao Li, Zhe Ma, Tianyu Du, and Shouling Ji, CCS 2026. [CCF-A] [TH-A] [CORE-A*] [Code](https://github.com/xaddwell/PoisonLoRA)",
     " [LoRAShield: Data-Free Editing Alignment for Secure Personalized LoRA Sharing](https://arxiv.org/pdf/2507.07056), **Jiahao Chen**$^\\star$, Junhao Li $^\\star$, Yiming Wang, Yong Yang, Yi Jiang, Chunyi Zhou, Qingming Li, Tianyu Du, Shouling Ji, KDD 2026 Oral. [CCF-A] [TH-A] [CORE-A*] [Code](https://github.com/xaddwell/LoRAShield)",
@@ -189,8 +192,6 @@
     " [Sleeping Secrets: How Fine-Tuning Reawakens Privacy Risks in Language Models](https://arxiv.org/abs/2610.01365), Jianhong Li, **Jiahao Chen**, Yuwen Pu, Chunyi Zhou, Oubo Ma, Zhou Feng, Hangtao Zhang, Jichao Bi, Chunqiang Hu, arXiv 2026.",
     " [High-quality Data Do not Mean Safe! Poisoning LLMs after Data Selection](https://arxiv.org/abs/2610.01367), Kaiyang Li, **Jiahao Chen**, Yuwen Pu, Chunyi Zhou, Tong Zhang, Bin Cai, Chunqiang Hu, Haibo Hu, arXiv 2026.",
     " [Safety in Self-Evolving Agents: A Survey](https://arxiv.org/abs/2610.00093), **Jiahao Chen**, Zhou Feng, Oubo Ma, Yichen Yan, Ruixiao Lin, Hangtao Zhang, Linkang Du, Hengyu An, Yong Yang, Jun Liu, Junhao Li, Naen Xu, Chunyi Zhou, Yuan Su, Zehao Jin, Qianli Ma, Leyi Qi, Yiming Wang, Zhe Ma, Yuwen Pu, Mengyao Du, Yuanyi Song, Enhao Huang, Zhihui Fu, Jun Wang, Jinfeng Li, Yuefeng Chen, Hui Xue, Yiming Li, Tianyu Du, Shouling Ji, arXiv 2026.",
-    " [A Finger on the Scale: Covert Policy Steering through Agentic Skills](https://arxiv.org/abs/2609.02564), Jiarui Li, **Jiahao Chen**, Chunyi Zhou, Yuwen Pu, Oubo Ma, Zhou Feng, Chunqiang Hu, Shouling Ji, arXiv 2026.",
-    " [The Shape of Ownership: Verifying LLM Provenance through Semantic Structures](https://arxiv.org/abs/2609.02553), Zhongrui Sun, **Jiahao Chen**, Oubo Ma, Yuwen Pu, Zhou Feng, Haibo Hu, Shouling Ji, arXiv 2026.",
     " [Lilith: Backdoor Generalization under Training-Inference Trigger Shift](https://arxiv.org/abs/2607.26099), Zhou Feng, **Jiahao Chen**, Chunyi Zhou, Yuan Su, Tianyu Du, Yuwen Pu, Jianhai Chen, Jinbao Li, Shouling Ji, arXiv 2026.",
     " [Flipping Minds by Flipping Bits: Decision-Level Cognitive Hijacking of Large Language Models](https://arxiv.org/abs/2607.25227), Yu Yan, **Jiahao Chen**, Siqi Lu, Yongjuan Wang, Ziming Zhao, Zhaoxuan Li, Tianyu Du, Qingjun Yuan, Shouling Ji, arXiv 2026.",
     " [Profiling for Pennies: Unveiling the Privacy Iceberg of LLM Agents](https://arxiv.org/abs/2605.06232), **Jiahao Chen**, Qi Zhang, Ruixiao Lin, Chunyi Zhou, Tianyu Du, Qingming Li, Tong Zhang, Junhao Li, Yuwen Pu, Shouling Ji, arXiv 2026.",
