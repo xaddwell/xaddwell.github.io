@@ -668,6 +668,62 @@ span.chip.chip--muted {
     background: linear-gradient(135deg, #a16207, #854d0e);
 }
 
+.name-pl {
+    position: relative;
+    cursor: help;
+    border-bottom: 1px dotted var(--accent);
+    white-space: nowrap;
+}
+
+.name-pl__star {
+    font-size: 0.72em;
+    color: var(--accent);
+    margin-left: 0.05em;
+}
+
+.name-pl::after {
+    content: attr(data-tip);
+    position: absolute;
+    left: 50%;
+    bottom: 145%;
+    transform: translateX(-50%) translateY(3px);
+    padding: 0.3rem 0.6rem;
+    border-radius: 8px;
+    background: #1f2937;
+    color: #ffffff;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.28);
+    transition: opacity 0.15s ease, transform 0.15s ease;
+    z-index: 30;
+}
+
+.name-pl::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 128%;
+    transform: translateX(-50%);
+    border: 5px solid transparent;
+    border-top-color: #1f2937;
+    opacity: 0;
+    transition: opacity 0.15s ease;
+    z-index: 30;
+}
+
+.name-pl:hover::after,
+.name-pl:hover::before {
+    opacity: 1;
+}
+
+.name-pl:hover::after {
+    transform: translateX(-50%) translateY(0);
+}
+
 .gh-tag {
     display: inline-flex;
     align-items: center;
