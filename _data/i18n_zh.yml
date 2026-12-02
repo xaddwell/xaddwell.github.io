@@ -1,0 +1,99 @@
+# Chinese translations for the homepage.
+# Values are markdown (same syntax as the English source in _data/profile.json);
+# the client-side switcher converts them to HTML at runtime.
+# Publications and preprints are intentionally NOT translated.
+
+ui:
+  homepage: "主页"
+  sections: "导航"
+  headings:
+    research: "AI 风险度量与缓解"
+    news: "最新动态"
+    publications: "代表性论文"
+    honors: "荣誉与奖励"
+    education: "教育经历"
+    service: "学术服务"
+    internships: "实习经历"
+    preprints: "在审预印本"
+  posts:
+    title: "博客"
+    subtitle: "论文页面与个人分享。"
+    paper_pages: "论文页面"
+    personal_posts: "个人分享"
+  nav:
+    - "关于我"
+    - "研究方向"
+    - "最新动态"
+    - "代表性论文"
+    - "荣誉与奖励"
+    - "教育经历"
+    - "学术服务"
+    - "实习经历"
+    - "博客"
+
+bio:
+  - "我目前是浙江大学 [NESA 实验室](https://nesa.zju.edu.cn/) 四年级博士生，师从 [纪守领](https://scholar.google.com/citations?user=5HoF_9oAAAAJ) 教授。本科毕业于宁波大学阳明创新班计算机科学专业（荣誉学士），师从 [严迪群](http://www.yandiqun.com/) 教授。"
+  - "我的研究聚焦于真实场景下的可信生成式人工智能，特别是 AI 安全、AI 版权保护与隐私保护 AI。长期目标是加强 AI 技术的源头治理、整治非法 AI 应用。近期主要关注多模态大模型（MLLM）、文生图（T2I）模型与 LLM 智能体的安全与隐私风险。"
+  - "**欢迎有共同研究兴趣的本科生与研究生合作。** 可通过邮件联系我，或扫描我的 [微信二维码](__WECHAT_IMAGE__)。"
+
+research:
+  - title: "风险度量"
+    items:
+      - "对抗攻击"
+      - "木马攻击"
+      - "模型劫持"
+      - "大模型与多模态大模型安全"
+      - "智能体安全"
+  - title: "风险缓解"
+    items:
+      - "后门防御"
+      - "隐私保护"
+      - "数据与模型版权"
+      - "大模型与智能体安全"
+
+news:
+  - "*2026.12*：两篇论文被 AAAI 2027 录用，祝贺所有合作者！"
+  - "*2026.10*：获得浙江大学 2025-2026 学年研究生国家奖学金。"
+  - "*2026.08*：我们的综述 [Safety in Self-Evolving Agents](https://xaddwell.github.io/Awesome-Self-Evolving-Agent-Safety/) 上线！"
+  - "*2026.08*：我们的 [PoisonLoRA](https://github.com/xaddwell/PoisonLoRA) 入选 CCSC 2026 最佳海报！"
+  - "*2026.08*：一篇论文被 IEEE TDSC 2026 录用，祝贺 Yiming！"
+  - "*2026.08*：两篇论文被 EMNLP 2026 Findings 录用，祝贺所有合作者！"
+  - "*2026.07*：一篇论文被 ACM CCS 2026 录用，祝贺马教授！"
+  - "*2026.06*：一篇论文被 ECCV 2026 录用，祝贺 Yiming！"
+  - "*2026.05*：一篇论文被 ACM CCS 2026 录用，祝贺所有合作者！"
+  - "*2026.05*：两篇论文被 KDD 2026 录用，祝贺所有合作者！"
+  - "*2026.05*：四篇论文被 ICML 2026 录用，祝贺所有合作者！"
+  - "*2026.04*：我们的[报告](__REPORT_PDF__)上线！"
+  - "*2026.03*：我们的[报告](https://github.com/xaddwell/awesome-openclaw-security)与[综述](https://github.com/xaddwell/awesome-agentic-memory-safety)仓库上线！"
+  - "*2026.03*：一篇论文被 ICME 2026 录用，祝贺 Xing！"
+  - "*2026.02*：一篇论文被 TIFS 2026 录用，祝贺 Qianli！"
+  - "*2026.01*：两篇论文被 ICLR 2026 录用，祝贺 Linpei 与 Jianing！"
+  - "*2025.12*：一篇论文被 TIFS 2025 录用，祝贺叶神！"
+  - "*2025.11*：一篇论文被 KDD 2026 录用，祝贺周神！"
+  - "*2025.11*：我们的可信联邦学习库（[TFLlib](https://github.com/xaddwell/TFLlib)）开源！"
+  - "*2025.11*：一篇论文被 MMM 2026 录用，祝贺 Junhao！"
+  - "*2025.08*：一篇论文被 TDSC 2025 录用，祝贺蒲教授！"
+  - "*2025.07*：一篇论文被 MM 2025 录用，祝贺周神！"
+  - "*2025.05*：一篇论文被 ACL 2025 录用，祝贺 Xindi！"
+  - "*2025.04*：一篇论文被 TDSC 2025 录用，祝贺蒲教授！"
+  - "*2025.04*：一篇论文被 ICMR 2025 Oral 录用，祝贺 Zhiming！"
+  - "*2025.03*：一篇论文被 ICME 2025 Oral 录用，祝贺周神！"
+  - "*2024.10*：两篇论文被 AAAI 2025 录用，祝贺 Xing！"
+
+honors:
+  - "*2026.10* 浙江大学 2025-2026 学年研究生国家奖学金。"
+  - "*2026.08* CCSC 2026 最佳海报奖（[PoisonLoRA](https://github.com/xaddwell/PoisonLoRA)）。"
+  - "*2025.12* 中国科协青年科技人才培育工程博士生专项计划（第二届）。"
+
+education:
+  - "*2023.09 - 至今*，浙江大学计算机科学与技术学院电子信息专业，博士研究生。"
+  - "*2019.09 - 2023.06*，宁波大学阳明学院计算机科学专业，工学学士。"
+
+service:
+  - "*会议审稿人：* NeurIPS、ICLR、ICML、CVPR、ECCV、KDD、ACL、ACL ARR、WWW、AAAI、ACM MM、AAMAS、GlobeCom、SaTML"
+  - "*期刊审稿人：* TDSC、TIFS、TASLP、Neural Networks"
+
+internships:
+  - "*2023.05 - 2025.07*，蚂蚁集团，杭州。"
+  - "*2025.07 - 2026.07*，OPPO 研究院，深圳。"
+  - "*2026.08 - 至今*，阿里巴巴安全，杭州。研究方向：智能体安全。"

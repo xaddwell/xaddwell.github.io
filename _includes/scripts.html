@@ -1,8 +1,11 @@
 <script src="{{ '/assets/js/main.min.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/i18n-data.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/i18n.js' | relative_url }}"></script>
 
 {% include analytics.html %}
 {% include fetch_google_scholar_stats.html %}
 
+<button id="lang-toggle" class="lang-toggle" type="button" aria-label="切换到中文">中文</button>
 <button id="theme-toggle" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button>
 <script>
 (function () {

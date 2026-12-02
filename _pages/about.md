@@ -15,21 +15,22 @@ redirect_from:
     <h1>{{ profile.profile.name }}</h1>
     <div class="home-hero__bio">
       {% for paragraph in profile.profile.bio %}
-      {{ paragraph | replace: "__WECHAT_IMAGE__", profile.site.wechat_image | markdownify }}
+      <div class="bio-item" data-i18n="bio.{{ forloop.index0 }}" data-block="1">{{ paragraph | replace: "__WECHAT_IMAGE__", profile.site.wechat_image | markdownify }}</div>
       {% endfor %}
     </div>
   </div>
 </div>
 
 <section class="profile-section card" id="research">
-  <h2><i class="fas fa-flask"></i>AI Risk Measurement and Mitigation</h2>
+  <h2><i class="fas fa-flask"></i><span data-i18n="ui.headings.research">AI Risk Measurement and Mitigation</span></h2>
   {% for area in profile.research_areas %}
+  {% assign area_index = forloop.index0 %}
   <div class="topic-group">
-    <h3>{{ area.title }}</h3>
+    <h3><span data-i18n="research.{{ area_index }}.title">{{ area.title }}</span></h3>
     <ul class="topic-list">
       {% for item in area.items %}
       <li>
-        <strong>{{ item.label }}</strong>
+        <strong data-i18n="research.{{ area_index }}.items.{{ forloop.index0 }}">{{ item.label }}</strong>
         {% for link in item.links %}
           {% if link.url != "" %}
           <a class="chip" href="{{ link.url }}">{{ link.text }}</a>
@@ -45,17 +46,17 @@ redirect_from:
 </section>
 
 <section class="profile-section card" id="news">
-  <h2><i class="fas fa-newspaper"></i>News</h2>
+  <h2><i class="fas fa-newspaper"></i><span data-i18n="ui.headings.news">News</span></h2>
   <ul class="timeline-list">
     {% for item in profile.news %}
-    <li>{{ item | replace: "__REPORT_PDF__", profile.site.report_pdf | markdownify | remove: "<p>" | remove: "</p>" }}</li>
+    <li data-i18n="news.{{ forloop.index0 }}">{{ item | replace: "__REPORT_PDF__", profile.site.report_pdf | markdownify | remove: "<p>" | remove: "</p>" }}</li>
     {% endfor %}
   </ul>
 </section>
 
 <section class="profile-section card" id="publications">
   <div class="section-heading">
-    <h2><i class="fas fa-book-open"></i>Selected Publications</h2>
+    <h2><i class="fas fa-book-open"></i><span data-i18n="ui.headings.publications">Selected Publications</span></h2>
     {{ profile.publications_note | markdownify }}
   </div>
   <ol class="publication-list">
@@ -68,7 +69,7 @@ redirect_from:
   <details class="preprint-box">
     <summary>
       <i class="fas fa-chevron-right" aria-hidden="true"></i>
-      <span>Preprints under review</span>
+      <span data-i18n="ui.headings.preprints">Preprints under review</span>
       <span class="chip chip--muted">{{ profile.preprints.size }}</span>
     </summary>
     <ol class="publication-list publication-list--preprints">
@@ -82,37 +83,37 @@ redirect_from:
 
 <div class="compact-grid">
   <section class="profile-section profile-section--compact card" id="honors">
-    <h2><i class="fas fa-trophy"></i>Honors and Awards</h2>
+    <h2><i class="fas fa-trophy"></i><span data-i18n="ui.headings.honors">Honors and Awards</span></h2>
     <ul class="simple-list">
       {% for item in profile.honors %}
-      <li>{{ item | markdownify | remove: "<p>" | remove: "</p>" }}</li>
+      <li data-i18n="honors.{{ forloop.index0 }}">{{ item | markdownify | remove: "<p>" | remove: "</p>" }}</li>
       {% endfor %}
     </ul>
   </section>
 
   <section class="profile-section profile-section--compact card" id="educations">
-    <h2><i class="fas fa-graduation-cap"></i>Educations</h2>
+    <h2><i class="fas fa-graduation-cap"></i><span data-i18n="ui.headings.education">Educations</span></h2>
     <ul class="simple-list">
       {% for item in profile.education %}
-      <li>{{ item | markdownify | remove: "<p>" | remove: "</p>" }}</li>
+      <li data-i18n="education.{{ forloop.index0 }}">{{ item | markdownify | remove: "<p>" | remove: "</p>" }}</li>
       {% endfor %}
     </ul>
   </section>
 
   <section class="profile-section profile-section--compact card" id="service">
-    <h2><i class="fas fa-users"></i>Service</h2>
+    <h2><i class="fas fa-users"></i><span data-i18n="ui.headings.service">Service</span></h2>
     <ul class="simple-list">
       {% for item in profile.service %}
-      <li>{{ item | markdownify | remove: "<p>" | remove: "</p>" }}</li>
+      <li data-i18n="service.{{ forloop.index0 }}">{{ item | markdownify | remove: "<p>" | remove: "</p>" }}</li>
       {% endfor %}
     </ul>
   </section>
 
   <section class="profile-section profile-section--compact card" id="internships">
-    <h2><i class="fas fa-briefcase"></i>Internships</h2>
+    <h2><i class="fas fa-briefcase"></i><span data-i18n="ui.headings.internships">Internships</span></h2>
     <ul class="simple-list">
       {% for item in profile.internships %}
-      <li>{{ item | markdownify | remove: "<p>" | remove: "</p>" }}</li>
+      <li data-i18n="internships.{{ forloop.index0 }}">{{ item | markdownify | remove: "<p>" | remove: "</p>" }}</li>
       {% endfor %}
     </ul>
   </section>

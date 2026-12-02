@@ -860,6 +860,36 @@ a:hover .gh-tag {
     transform: translateY(-3px);
 }
 
+#lang-toggle {
+    position: fixed;
+    right: 1.9rem;
+    bottom: 4.75rem;
+    z-index: 9999;
+    min-width: 46px;
+    height: 46px;
+    padding: 0 0.7rem;
+    border-radius: 999px;
+    border: 1px solid var(--card-border);
+    background: var(--card-bg);
+    color: var(--accent);
+    box-shadow: var(--shadow-md);
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 0.88rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#lang-toggle:hover {
+    transform: translateY(-3px);
+}
+
+html.lang-zh .page__content,
+html.lang-zh .sidebar-nav__link {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+}
+
 /* ============================================================
    Dark mode component overrides
    ============================================================ */
@@ -914,6 +944,15 @@ a:hover .gh-tag {
         bottom: 1rem;
         width: 42px;
         height: 42px;
+    }
+
+    #lang-toggle {
+        right: 1rem;
+        bottom: 4.15rem;
+        min-width: 42px;
+        height: 42px;
+        padding: 0;
+        font-size: 0.8rem;
     }
 }
 

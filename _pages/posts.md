@@ -17,16 +17,16 @@ author_profile: true
 
 <div class="home-hero card" id="posts-top">
   <div class="home-hero__intro">
-    <h1>Posts</h1>
+    <h1 data-i18n="ui.posts.title">Posts</h1>
     <div class="home-hero__bio">
-      <p>Paper pages and personal posts.</p>
+      <p data-i18n="ui.posts.subtitle">Paper pages and personal posts.</p>
     </div>
   </div>
 </div>
 
 {% if paper_posts.size > 0 %}
 <section class="profile-section card" id="paper-pages">
-  <h2><i class="fas fa-file-alt"></i>Paper Pages</h2>
+  <h2><i class="fas fa-file-alt"></i><span data-i18n="ui.posts.paper_pages">Paper Pages</span></h2>
   <ul class="post-list">
     {% for post in paper_posts %}
     <li class="post-item">
@@ -44,7 +44,7 @@ author_profile: true
 
 {% if personal_posts.size > 0 %}
 <section class="profile-section card" id="personal-posts">
-  <h2><i class="fas fa-pen"></i>Personal Posts</h2>
+  <h2><i class="fas fa-pen"></i><span data-i18n="ui.posts.personal_posts">Personal Posts</span></h2>
   <ul class="post-list">
     {% for post in personal_posts %}
     <li class="post-item">
