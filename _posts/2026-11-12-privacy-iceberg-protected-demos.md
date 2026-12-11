@@ -10,7 +10,7 @@ noindex: true
 author_profile: true
 ---
 
-<script src="{{ '/assets/js/pid-demo-payload.js?v=20261211c' | relative_url }}"></script>
+<script src="{{ '/assets/js/pid-demo-payload.js?v=20261211d' | relative_url }}"></script>
 
 <div class="pid-lock" id="pid-lock">
   <h2 class="pid-lock__title"><i class="fas fa-lock"></i> Protected materials</h2>
@@ -34,7 +34,7 @@ author_profile: true
   var input = document.getElementById('pid-password');
   var toggleBtn = document.getElementById('pid-toggle');
   var errorEl = document.getElementById('pid-error');
-  var SESSION_KEY = 'pid-ok-202612';
+  var SESSION_KEY = 'pid-ok-202612-a';
   var busy = false;
 
   if (toggleBtn) {

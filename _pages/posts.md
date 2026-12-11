@@ -8,7 +8,9 @@ author_profile: true
 {% assign paper_posts = "" | split: "" %}
 {% assign personal_posts = "" | split: "" %}
 {% for post in site.posts %}
-  {% if post.tags contains "paper" %}
+  {% if post.tags contains "protected" %}
+    {% continue %}
+  {% elsif post.tags contains "paper" %}
     {% assign paper_posts = paper_posts | push: post %}
   {% else %}
     {% assign personal_posts = personal_posts | push: post %}
