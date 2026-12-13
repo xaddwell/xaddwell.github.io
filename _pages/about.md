@@ -61,7 +61,9 @@ redirect_from:
   </div>
   <ol class="publication-list">
     {% for item in profile.publications %}
-    <li>{{ item | replace: "[CCF-A]", '<span class="ccf-badge ccf-a">CCF-A</span>' | replace: "[CCF-B]", '<span class="ccf-badge ccf-b">CCF-B</span>' | replace: "[CCF-C]", '<span class="ccf-badge ccf-c">CCF-C</span>' | replace: "[TH-A]", '<span class="ccf-badge th-a">TH-A</span>' | replace: "[CORE-A*]", '<span class="ccf-badge core-astar">CORE A*</span>' | replace: "[CORE-A]", '<span class="ccf-badge core-a">CORE A</span>' | replace: "**Jiahao Chen**$^\star$[PL]", '<span class="name-pl" data-tip="Project Lead" title="Project Lead"><strong>Jiahao Chen</strong><sup class="name-pl__star">&#8902;</sup><sup class="name-pl__role">PL</sup></span>' | replace: "[Code](", '[<span class="gh-tag" title="Code"><i class="fab fa-github" aria-hidden="true"></i></span>](' | markdownify | remove: "<p>" | remove: "</p>" }}</li>
+    {% assign pub_title = item | split: "](" | first | strip | remove_first: "[" %}
+    {% assign pub_title_norm = pub_title | downcase | strip %}
+    <li>{{ item | replace: "[CCF-A]", '<span class="ccf-badge ccf-a">CCF-A</span>' | replace: "[CCF-B]", '<span class="ccf-badge ccf-b">CCF-B</span>' | replace: "[CCF-C]", '<span class="ccf-badge ccf-c">CCF-C</span>' | replace: "[TH-A]", '<span class="ccf-badge th-a">TH-A</span>' | replace: "[CORE-A*]", '<span class="ccf-badge core-astar">CORE A*</span>' | replace: "[CORE-A]", '<span class="ccf-badge core-a">CORE A</span>' | replace: "**Jiahao Chen**$^\star$[PL]", '<span class="name-pl" data-tip="Project Lead" title="Project Lead"><strong>Jiahao Chen</strong><sup class="name-pl__star">&#8902;</sup><sup class="name-pl__role">PL</sup></span>' | replace: "[Code](", '[<span class="gh-tag" title="Code"><i class="fab fa-github" aria-hidden="true"></i></span>](' | markdownify | remove: "<p>" | remove: "</p>" }}{% include cite-button.html title=pub_title %}</li>
     {% endfor %}
   </ol>
 
@@ -74,7 +76,8 @@ redirect_from:
     </summary>
     <ol class="publication-list publication-list--preprints">
       {% for item in profile.preprints %}
-      <li>{{ item | markdownify | remove: "<p>" | remove: "</p>" }}</li>
+      {% assign pre_title = item | split: "](" | first | strip | remove_first: "[" %}
+      <li>{{ item | markdownify | remove: "<p>" | remove: "</p>" }}{% include cite-button.html title=pre_title %}</li>
       {% endfor %}
     </ol>
   </details>
@@ -117,4 +120,14 @@ redirect_from:
       {% endfor %}
     </ul>
   </section>
+</div>
+
+<div id="cite-modal" class="cite-modal" hidden>
+  <div class="cite-modal__box">
+    <div class="cite-modal__head">
+      <strong>BibTeX</strong>
+      <button type="button" class="cite-modal__close" aria-label="Close"><i class="fas fa-times" aria-hidden="true"></i></button>
+    </div>
+    <textarea id="cite-modal-text" readonly spellcheck="false"></textarea>
+  </div>
 </div>

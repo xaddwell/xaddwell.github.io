@@ -3,6 +3,10 @@
 window.I18N_ZH = {{ site.data.i18n_zh | jsonify | replace: "__WECHAT_IMAGE__", site.data.profile.site.wechat_image | replace: "__REPORT_PDF__", site.data.profile.site.report_pdf }};
 </script>
 <script src="{{ '/assets/js/i18n.js' | relative_url }}"></script>
+<script>
+window.BIBTEX_ENTRIES = {{ site.data.bibtex | jsonify }};
+</script>
+<script src="{{ '/assets/js/cite.js' | relative_url }}"></script>
 
 {% include analytics.html %}
 {% include fetch_google_scholar_stats.html %}

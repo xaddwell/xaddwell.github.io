@@ -1,0 +1,132 @@
+# BibTeX entries for the Cite buttons.
+# key = citation key used in the .bib entry; title must match the publication title.
+
+- key: chen2026beyond
+  title: "Beyond Over-Refusal: Defending Indirect Prompt Injection via Latent Instruction Manifolds"
+  bibtex: |
+    @inproceedings{chen2026beyond,
+      title={Beyond Over-Refusal: Defending Indirect Prompt Injection via Latent Instruction Manifolds},
+      author={Chen, Jiahao and Yin, Rui and Li, Xinfeng and Ma, Qianli and Du, Tianyu and Fu, Zhihui and Wang, Jun and Wang, Zhaoxiang and Ji, Shouling},
+      booktitle={Findings of the Association for Computational Linguistics: EMNLP 2026},
+      pages={3995--4001},
+      year={2026}
+    }
+
+- key: chen2026customization
+  title: "Customization under Fire: Plugin Poisoning in Text-to-Image Ecosystem"
+  bibtex: |
+    @inproceedings{chen2026customization,
+      title={Customization under Fire: Plugin Poisoning in Text-to-Image Ecosystem},
+      author={Chen, Jiahao and He, Xing and Yang, Yong and Li, Xinfeng and Zhou, Chunyi and Li, Junhao and Ma, Zhe and Du, Tianyu and Ji, Shouling},
+      booktitle={Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security},
+      pages={1252--1266},
+      year={2026}
+    }
+
+- key: chen2026safety
+  title: "Safety in Self-Evolving Agents: A Survey"
+  bibtex: |
+    @article{chen2026safety,
+      title={Safety in Self-Evolving Agents: A Survey},
+      author={Chen, Jiahao and Feng, Zhou and Ma, Oubo and Yan, Yichen and Lin, Ruixiao and Zhang, Hangtao and Du, Linkang and An, Hengyu and Yang, Yong and Liu, Jun and others},
+      journal={arXiv preprint arXiv:2610.00093},
+      year={2026}
+    }
+
+- key: du2026snapguard
+  title: "SnapGuard: Lightweight Prompt Injection Detection for Screenshot-Based Web Agents"
+  bibtex: |
+    @article{du2026snapguard,
+      title={SnapGuard: Lightweight Prompt Injection Detection for Screenshot-Based Web Agents},
+      author={Du, Mengyao and Fang, Han and Ma, Haokai and Chen, Jiahao and Xu, Kai and Yin, Quanjun and Chang, Ee-Chien},
+      journal={arXiv preprint arXiv:2604.25562},
+      year={2026}
+    }
+
+- key: he2026lora
+  title: "LoRA-Hash: Unveiling Model Identity from Heavy-Tailed Weight Distributions"
+  bibtex: |
+    @inproceedings{he2026lora,
+      title={LoRA-Hash: Unveiling Model Identity from Heavy-Tailed Weight Distributions},
+      author={He, Xing and Chen, Jiahao and Li, Junhao and Feng, Zhou and Ji, Shouling},
+      booktitle={2026 IEEE International Conference on Multimedia and Expo (ICME)},
+      pages={1--6},
+      year={2026},
+      organization={IEEE}
+    }
+
+- key: wang2026facearmor
+  title: "FaceArmor: A Universal Facial Image Protection Against Diffusion-Based Manipulations"
+  bibtex: |
+    @inproceedings{wang2026facearmor,
+      title={FaceArmor: A Universal Facial Image Protection Against Diffusion-Based Manipulations},
+      author={Wang, Yiming and Chen, Jiahao and Li, Qingming and Zhou, Chunyi and Chen, Zhi and Meng, Lingzhong and Li, Jinbao and Ji, Shouling},
+      booktitle={European Conference on Computer Vision},
+      pages={518--535},
+      year={2026},
+      organization={Springer}
+    }
+
+- key: wang2026aeiou
+  title: "Aeiou: A unified defense framework against nsfw prompts in text-to-image models"
+  bibtex: |
+    @article{wang2026aeiou,
+      title={Aeiou: A unified defense framework against nsfw prompts in text-to-image models},
+      author={Wang, Yiming and Chen, Jiahao and Li, Qingming and Zhang, Tong and Zeng, Rui and Yang, Xing and Ji, Shouling},
+      journal={IEEE Transactions on Dependable and Secure Computing},
+      year={2026},
+      publisher={IEEE}
+    }
+
+- key: chu2026attributing
+  title: "Attributing and exploiting safety vectors through global optimization in large language models"
+  bibtex: |
+    @inproceedings{chu2026attributing,
+      title={Attributing and exploiting safety vectors through global optimization in large language models},
+      author={Chu, Fengheng and Chen, Jiahao and Wang, Yuhong and Wang, Jun and Fu, Zhihui and Ji, Shouling and Dong, Lu and Li, Songze},
+      booktitle={Findings of the Association for Computational Linguistics: EMNLP 2026},
+      pages={7982--7997},
+      year={2026}
+    }
+
+- key: li2026high
+  title: "High-quality Data Do not Mean Safe! Poisoning LLMs after Data Selection"
+  bibtex: |
+    @article{li2026high,
+      title={High-quality Data Do not Mean Safe! Poisoning LLMs after Data Selection},
+      author={Li, Kaiyang and Chen, Jiahao and Pu, Yuwen and Zhou, Chunyi and Zhang, Tong and Cai, Bin and Hu, Chunqiang and Hu, Haibo},
+      journal={arXiv preprint arXiv:2610.01367},
+      year={2026}
+    }
+
+- key: peng2026statewise
+  title: "StateWise: Diagnosing and Repairing Persistent Operational State Before Agent Actions"
+  bibtex: |
+    @article{peng2026statewise,
+      title={StateWise: Diagnosing and Repairing Persistent Operational State Before Agent Actions},
+      author={Peng, Yongyuan and Feng, Zhou and Wu, Tongying and Chen, Jiahao and Su, Yuan and Zhou, Chunyi and Du, Tianyu and Ji, Shouling},
+      journal={arXiv preprint arXiv:2610.05241},
+      year={2026}
+    }
+
+- key: deng2023universal
+  title: "Universal defensive underpainting patch: Making your text invisible to optical character recognition"
+  bibtex: |
+    @inproceedings{deng2023universal,
+      title={Universal defensive underpainting patch: Making your text invisible to optical character recognition},
+      author={Deng, JiaCheng and Dong, Li and Chen, Jiahao and Yan, Diqun and Wang, Rangding and Ye, Dengpan and Zhao, Lingchen and Tian, Jinyu},
+      booktitle={Proceedings of the 31st ACM International Conference on Multimedia},
+      pages={7559--7568},
+      year={2023}
+    }
+
+- key: chen2026lorashield
+  title: "LoRAShield: Data-Free Editing Alignment for Secure Personalized LoRA Sharing"
+  bibtex: |
+    @inproceedings{chen2026lorashield,
+      title={LoRAShield: Data-Free Editing Alignment for Secure Personalized LoRA Sharing},
+      author={Chen, Jiahao and Li, Junhao and Wang, Yiming and Yang, Yong and Jiang, Yi and Zhou, Chunyi and Li, Qingming and Du, Tianyu and Ji, Shouling},
+      booktitle={Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V. 2},
+      pages={402--413},
+      year={2026}
+    }

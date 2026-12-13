@@ -1,0 +1,7 @@
+{% assign cite_title_norm = include.title | downcase | strip %}
+{% assign cite_available = false %}
+{% for entry in site.data.bibtex %}
+  {% assign entry_norm = entry.title | downcase | strip %}
+  {% if entry_norm == cite_title_norm %}{% assign cite_available = true %}{% endif %}
+{% endfor %}
+{% if cite_available %}<button type="button" class="cite-btn" data-cite="{{ include.title | escape }}" title="Copy BibTeX"><i class="fas fa-quote-right" aria-hidden="true"></i><span>Cite</span></button>{% endif %}
