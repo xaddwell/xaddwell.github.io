@@ -438,10 +438,10 @@
   title: "Contextual and Seasonal LSTMs for Time Series Anomaly Detection"
   site_title: "Contextual and Seasonal LSTMs for Time Series Anomaly Detection"
   bibtex: |
-    @article{zhang2026contextual,
+    @inproceedings{zhang2026contextual,
       title={Contextual and Seasonal LSTMs for Time Series Anomaly Detection},
       author={Zhang, Lingpei and Li, Qingming and Yang, Yong and Chen, Jiahao and Zeng, Rui and Lyu, Chenyang and Ji, Shouling},
-      journal={arXiv preprint arXiv:2602.09690},
+      booktitle={The Fourteenth International Conference on Learning Representations},
       year={2026}
     }
 
