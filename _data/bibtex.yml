@@ -456,3 +456,25 @@
       pages={267--278},
       year={2026}
     }
+
+- key: sun2026shape
+  title: "The Shape of Ownership: Verifying LLM Provenance through Semantic Structures"
+  site_title: "The Shape of Ownership: Verifying LLM Provenance through Semantic Structures"
+  bibtex: |
+    @article{sun2026shape,
+      title={The Shape of Ownership: Verifying LLM Provenance through Semantic Structures},
+      author={Sun, Zhongrui and Chen, Jiahao and Ma, Oubo and Pu, Yuwen and Feng, Zhou and Hu, Haibo and Ji, Shouling},
+      journal={arXiv preprint arXiv:2609.02553},
+      year={2026}
+    }
+
+- key: li2026finger
+  title: "A Finger on the Scale: Covert Policy Steering through Agentic Skills"
+  site_title: "A Finger on the Scale: Covert Policy Steering through Agentic Skills"
+  bibtex: |
+    @article{li2026finger,
+      title={A Finger on the Scale: Covert Policy Steering through Agentic Skills},
+      author={Li, Jiarui and Chen, Jiahao and Zhou, Chunyi and Pu, Yuwen and Ma, Oubo and Feng, Zhou and Hu, Chunqiang and Ji, Shouling},
+      journal={arXiv preprint arXiv:2609.02564},
+      year={2026}
+    }
