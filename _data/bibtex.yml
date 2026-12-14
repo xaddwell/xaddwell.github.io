@@ -409,3 +409,16 @@
       author={Ma, Oubo and Lin, Ruixiao and Dai, Yang and Chen, Jiahao and Zhou, Chunyi and Du, Linkang and Ji, Shouling},
       booktitle={Forty-third International Conference on Machine Learning}
     }
+
+- key: wang2026order
+  title: "Order within Chaos: Capturing Intrinsic Energy Anomalies for AI-Manipulated Image Forgery Localization"
+  site_title: "Order within Chaos: Capturing Intrinsic Energy Anomalies for AI-Manipulated Image Forgery Localization"
+  bibtex: |
+    @inproceedings{wang2026order,
+      title={Order within Chaos: Capturing Intrinsic Energy Anomalies for AI-Manipulated Image Forgery Localization},
+      author={Wang, Yiming and Wu, Baiqi and Li, Qingming and Chen, Jiahao and Zhang, Tong and Ji, Shouling},
+      booktitle={International Conference on Machine Learning},
+      pages={131220--131246},
+      year={2026},
+      organization={PMLR}
+    }
