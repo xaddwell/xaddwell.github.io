@@ -353,3 +353,59 @@
       pages={2061--2069},
       year={2025}
     }
+
+- key: feng2026lilith
+  title: "Lilith: Backdoor Generalization under Training-Inference Trigger Shift"
+  site_title: "Lilith: Backdoor Generalization under Training-Inference Trigger Shift"
+  bibtex: |
+    @article{feng2026lilith,
+      title={Lilith: Backdoor Generalization under Training-Inference Trigger Shift},
+      author={Feng, Zhou and Chen, Jiahao and Zhou, Chunyi and Su, Yuan and Du, Tianyu and Pu, Yuwen and Chen, Jianhai and Li, Jinbao and Ji, Shouling},
+      journal={arXiv preprint arXiv:2607.26099},
+      year={2026}
+    }
+
+- key: pu2025freetalk
+  title: "FreeTalk: A plug-and-play and black-box defense against speech synthesis attacks"
+  site_title: "FreeTalk:A plug-and-play and black-box defense against speech synthesis attacks"
+  bibtex: |
+    @article{pu2025freetalk,
+      title={FreeTalk: A plug-and-play and black-box defense against speech synthesis attacks},
+      author={Pu, Yuwen and Feng, Zhou and Zhou, Chunyi and Chen, Jiahao and Hu, Chunqiang and Hu, Haibo and Ji, Shouling},
+      journal={arXiv preprint arXiv:2509.00561},
+      year={2025}
+    }
+
+- key: ma2026duap
+  title: "DUAP: Disentanglement-based Universal Adversarial Perturbations for Robust Multilingual Speech Privacy Protection"
+  site_title: "DUAP: Disentanglement-based Universal Adversarial Perturbations for Robust Multilingual Speech Privacy Protection"
+  bibtex: |
+    @article{ma2026duap,
+      title={DUAP: Disentanglement-based Universal Adversarial Perturbations for Robust Multilingual Speech Privacy Protection},
+      author={Ma, Qianli and Zhang, Wenjie and Chen, Jiahao and Jia, Jiazhen and Wang, Rangding and Yan, Diqun},
+      journal={IEEE Transactions on Information Forensics and Security},
+      year={2026},
+      publisher={IEEE}
+    }
+
+- key: feng2025enkidu
+  title: "Enkidu: universal frequential perturbation for real-time audio privacy protection against voice deepfakes"
+  site_title: "Enkidu: Universal Frequential Perturbation for Real-Time Audio Privacy Protection against Voice Deepfakes"
+  bibtex: |
+    @inproceedings{feng2025enkidu,
+      title={Enkidu: universal frequential perturbation for real-time audio privacy protection against voice deepfakes},
+      author={Feng, Zhou and Chen, Jiahao and Zhou, Chunyi and Pu, Yuwen and Li, Qingming and Du, Tianyu and Ji, Shouling},
+      booktitle={Proceedings of the 33rd ACM International Conference on Multimedia},
+      pages={11638--11647},
+      year={2025}
+    }
+
+- key: maangel
+  title: "Angel or Demon: Investigating the Plasticity Interventions' Impact on Backdoor Threats in Deep Reinforcement Learning"
+  site_title: "Angel or Demon: Investigating the Plasticity Interventions' Impact on Backdoor Threats in Deep Reinforcement Learning"
+  bibtex: |
+    @inproceedings{maangel,
+      title={Angel or Demon: Investigating the Plasticity Interventions' Impact on Backdoor Threats in Deep Reinforcement Learning},
+      author={Ma, Oubo and Lin, Ruixiao and Dai, Yang and Chen, Jiahao and Zhou, Chunyi and Du, Linkang and Ji, Shouling},
+      booktitle={Forty-third International Conference on Machine Learning}
+    }
