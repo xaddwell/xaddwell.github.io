@@ -1,8 +1,10 @@
 # BibTeX entries for the Cite buttons.
-# key = citation key used in the .bib entry; title must match the publication title.
+# key = citation key; title = title inside the .bib entry;
+# site_title = EXACT title string used on the homepage (used for matching).
 
 - key: chen2026beyond
   title: "Beyond Over-Refusal: Defending Indirect Prompt Injection via Latent Instruction Manifolds"
+  site_title: "Beyond Over-Refusal: Defending Indirect Prompt Injection via Latent Instruction Manifolds"
   bibtex: |
     @inproceedings{chen2026beyond,
       title={Beyond Over-Refusal: Defending Indirect Prompt Injection via Latent Instruction Manifolds},
@@ -14,6 +16,7 @@
 
 - key: chen2026customization
   title: "Customization under Fire: Plugin Poisoning in Text-to-Image Ecosystem"
+  site_title: "Customization under Fire: Plugin Poisoning in Text-to-Image Ecosystem"
   bibtex: |
     @inproceedings{chen2026customization,
       title={Customization under Fire: Plugin Poisoning in Text-to-Image Ecosystem},
@@ -25,6 +28,7 @@
 
 - key: chen2026safety
   title: "Safety in Self-Evolving Agents: A Survey"
+  site_title: "Safety in Self-Evolving Agents: A Survey"
   bibtex: |
     @article{chen2026safety,
       title={Safety in Self-Evolving Agents: A Survey},
@@ -35,6 +39,7 @@
 
 - key: du2026snapguard
   title: "SnapGuard: Lightweight Prompt Injection Detection for Screenshot-Based Web Agents"
+  site_title: "SnapGuard: Lightweight Prompt Injection Detection for Screenshot-Based Web Agents"
   bibtex: |
     @article{du2026snapguard,
       title={SnapGuard: Lightweight Prompt Injection Detection for Screenshot-Based Web Agents},
@@ -45,6 +50,7 @@
 
 - key: he2026lora
   title: "LoRA-Hash: Unveiling Model Identity from Heavy-Tailed Weight Distributions"
+  site_title: "LoRA-Hash: Unveiling Model Identity from Heavy-Tailed Weight Distributions"
   bibtex: |
     @inproceedings{he2026lora,
       title={LoRA-Hash: Unveiling Model Identity from Heavy-Tailed Weight Distributions},
@@ -57,6 +63,7 @@
 
 - key: wang2026facearmor
   title: "FaceArmor: A Universal Facial Image Protection Against Diffusion-Based Manipulations"
+  site_title: "FaceArmor: A Universal Facial Image Protection Against Diffusion-Based Manipulations"
   bibtex: |
     @inproceedings{wang2026facearmor,
       title={FaceArmor: A Universal Facial Image Protection Against Diffusion-Based Manipulations},
@@ -69,6 +76,7 @@
 
 - key: wang2026aeiou
   title: "Aeiou: A unified defense framework against nsfw prompts in text-to-image models"
+  site_title: "AEIOU: A Unified Defense Framework against NSFW Prompts in Text-to-Image Models"
   bibtex: |
     @article{wang2026aeiou,
       title={Aeiou: A unified defense framework against nsfw prompts in text-to-image models},
@@ -80,6 +88,7 @@
 
 - key: chu2026attributing
   title: "Attributing and exploiting safety vectors through global optimization in large language models"
+  site_title: "Attributing and Exploiting Safety Vectors through Global Optimization in Large Language Models"
   bibtex: |
     @inproceedings{chu2026attributing,
       title={Attributing and exploiting safety vectors through global optimization in large language models},
@@ -91,6 +100,7 @@
 
 - key: li2026high
   title: "High-quality Data Do not Mean Safe! Poisoning LLMs after Data Selection"
+  site_title: "High-quality Data Do not Mean Safe! Poisoning LLMs after Data Selection"
   bibtex: |
     @article{li2026high,
       title={High-quality Data Do not Mean Safe! Poisoning LLMs after Data Selection},
@@ -101,6 +111,7 @@
 
 - key: peng2026statewise
   title: "StateWise: Diagnosing and Repairing Persistent Operational State Before Agent Actions"
+  site_title: "StateWise: Diagnosing and Repairing Persistent Operational State Before Agent Actions"
   bibtex: |
     @article{peng2026statewise,
       title={StateWise: Diagnosing and Repairing Persistent Operational State Before Agent Actions},
@@ -111,6 +122,7 @@
 
 - key: deng2023universal
   title: "Universal defensive underpainting patch: Making your text invisible to optical character recognition"
+  site_title: "Universal defensive underpainting patch: Making your text invisible to optical character recognition"
   bibtex: |
     @inproceedings{deng2023universal,
       title={Universal defensive underpainting patch: Making your text invisible to optical character recognition},
@@ -122,6 +134,7 @@
 
 - key: chen2026lorashield
   title: "LoRAShield: Data-Free Editing Alignment for Secure Personalized LoRA Sharing"
+  site_title: "LoRAShield: Data-Free Editing Alignment for Secure Personalized LoRA Sharing"
   bibtex: |
     @inproceedings{chen2026lorashield,
       title={LoRAShield: Data-Free Editing Alignment for Secure Personalized LoRA Sharing},
@@ -129,4 +142,214 @@
       booktitle={Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V. 2},
       pages={402--413},
       year={2026}
+    }
+
+- key: qinmada
+  title: "MADA-Attack: Transferable Multi-modal Attention Distraction Adversarial Attack against Vision Language Models"
+  site_title: "MADA-Attack: Transferable Multi-modal Attention Distraction Adversarial Attack against Vision Language Models"
+  bibtex: |
+    @inproceedings{qinmada,
+      title={MADA-Attack: Transferable Multi-modal Attention Distraction Adversarial Attack against Vision Language Models},
+      author={Qin, Zhihan and Chen, Jiahao and Zhou, Chunyi and Pu, Yuwen and Hu, Chunqiang and Liu, Xiaolei and Ji, Shouling},
+      booktitle={Forty-third International Conference on Machine Learning}
+    }
+
+- key: chen2026profiling
+  title: "Profiling for Pennies: Unveiling the Privacy Iceberg of LLM Agents"
+  site_title: "Profiling for Pennies: Unveiling the Privacy Iceberg of LLM Agents"
+  bibtex: |
+    @article{chen2026profiling,
+      title={Profiling for Pennies: Unveiling the Privacy Iceberg of LLM Agents},
+      author={Chen, Jiahao and Zhang, Qi and Lin, Ruixiao and Zhou, Chunyi and Du, Tianyu and Li, Qingming and Zhang, Tong and Li, Junhao and Pu, Yuwen and Ji, Shouling},
+      journal={arXiv preprint arXiv:2605.06232},
+      year={2026}
+    }
+
+- key: zhao2025enhancing
+  title: "Enhancing Adversarial Transferability via Self-Ensemble Feature Alignment"
+  site_title: "Enhancing Adversarial Transferability via Self-Ensemble Feature Alignment"
+  bibtex: |
+    @inproceedings{zhao2025enhancing,
+      title={Enhancing Adversarial Transferability via Self-Ensemble Feature Alignment},
+      author={Zhao, Zhiming and Chen, Jiahao and Li, Qingming and Zhou, Chunyi and Ji, Shouling},
+      booktitle={Proceedings of the 2025 International Conference on Multimedia Retrieval},
+      pages={1858--1867},
+      year={2025}
+    }
+
+- key: shi2026boy
+  title: "The Boy Who Cried Wolf: Adversarial Misclassification of Safe Inputs as Unsafe in Multimodal Guardrails"
+  site_title: "The Boy Who Cried Wolf: Adversarial Misclassification of Safe Inputs as Unsafe in Multimodal Guardrails"
+  bibtex: |
+    @inproceedings{shi2026boy,
+      title={The Boy Who Cried Wolf: Adversarial Misclassification of Safe Inputs as Unsafe in Multimodal Guardrails},
+      author={Shi, Shuo and Yin, Rui and Xu, Naen and Chen, Jiahao and Zhou, Chunyi and Du, Tianyu and Fu, Zhihui and Wang, Jun and Wang, Zhaoxiang and Ji, Shouling},
+      booktitle={Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V. 2},
+      pages={4240--4251},
+      year={2026}
+    }
+
+- key: he2025camh
+  title: "CAMH: Advancing Model Hijacking Attack in Machine Learning"
+  site_title: "CAMH: Advancing Model Hijacking Attack in Machine Learning"
+  bibtex: |
+    @inproceedings{he2025camh,
+      title={CAMH: Advancing Model Hijacking Attack in Machine Learning},
+      author={He, Xing and Chen, Jiahao and Pu, Yuwen and Li, Qingming and Zhou, Chunyi and Wu, Yingcai and Li, Jinbao and Ji, Shouling},
+      booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
+      volume={39},
+      number={16},
+      pages={17141--17149},
+      year={2025}
+    }
+
+- key: ma2026intraguard
+  title: "IntraGuard: Committee-Side Defenses Against Review Outsourcing to Commercial Chatbots"
+  site_title: "IntraGuard: Committee-Side Defenses Against Review Outsourcing to Commercial Chatbots"
+  bibtex: |
+    @inproceedings{ma2026intraguard,
+      title={IntraGuard: Committee-Side Defenses Against Review Outsourcing to Commercial Chatbots},
+      author={Ma, Oubo and Lin, Ruixiao and Chen, Jiahao and Su, Yuan and Yang, Yong and Ji, Shouling},
+      booktitle={Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security},
+      pages={4178--4192},
+      year={2026}
+    }
+
+- key: feng2025poison
+  title: "Poison in the well: Feature embedding disruption in backdoor attacks"
+  site_title: "Poison in the Well: Feature Embedding Disruption in Backdoor Attacks"
+  bibtex: |
+    @inproceedings{feng2025poison,
+      title={Poison in the well: Feature embedding disruption in backdoor attacks},
+      author={Feng, Zhou and Chen, Jiahao and Zhou, Chunyi and Pu, Yuwen and Li, Qingming and Ji, Shouling},
+      booktitle={2025 IEEE International Conference on Multimedia and Expo (ICME)},
+      pages={1--6},
+      year={2025},
+      organization={IEEE}
+    }
+
+- key: ye2025stealthphase
+  title: "StealthPhase: Toward a Stealthy Backdoor Attack Against Speaker Recognition"
+  site_title: "StealthPhase: Towards a Stealthy Backdoor Attack Against Speaker Recognition"
+  bibtex: |
+    @article{ye2025stealthphase,
+      title={StealthPhase: Toward a Stealthy Backdoor Attack Against Speaker Recognition},
+      author={Ye, Zhe and Yan, Qiben and Chen, Jiahao and Kang, Xiangui and Huang, Jiwu},
+      journal={IEEE Transactions on Information Forensics and Security},
+      volume={20},
+      pages={13328--13341},
+      year={2025},
+      publisher={IEEE}
+    }
+
+- key: liu2026star
+  title: "Star: Strategy-driven automatic jailbreak red-teaming for large language model"
+  site_title: "STAR: Strategy-driven Automatic Jailbreak Red-teaming For Large Language Model"
+  bibtex: |
+    @inproceedings{liu2026star,
+      title={Star: Strategy-driven automatic jailbreak red-teaming for large language model},
+      author={Liu, Jianing and Li, Qingming and Chen, Jiahao and Zeng, Rui and Zhao, Binbin and Ji, Shouling},
+      booktitle={The Fourteenth International Conference on Learning Representations},
+      year={2026}
+    }
+
+- key: li2026auditing
+  title: "Auditing M-LLMs for Privacy Risks: A Synthetic Benchmark and Evaluation Framework"
+  site_title: "Auditing M-LLMs for Privacy Risks: A Synthetic Benchmark and Evaluation Framework"
+  bibtex: |
+    @inproceedings{li2026auditing,
+      title={Auditing M-LLMs for Privacy Risks: A Synthetic Benchmark and Evaluation Framework},
+      author={Li, Junhao and Chen, Jiahao and Feng, Zhou and Zhou, Chunyi},
+      booktitle={International Conference on Multimedia Modeling},
+      pages={31--44},
+      year={2026},
+      organization={Springer}
+    }
+
+- key: he2024advusl
+  title: "Advusl: Targeted adversarial attack against u-shaped split learning"
+  site_title: "AdvUSL: Targeted Adversarial Attack against U-shaped Split Learning"
+  bibtex: |
+    @inproceedings{he2024advusl,
+      title={Advusl: Targeted adversarial attack against u-shaped split learning},
+      author={He, Yunxiao and Hu, Chunqiang and Pu, Yuwen and Chen, Jiahao and Li, Xingwang},
+      booktitle={2024 IEEE 21st International Conference on Mobile Ad-Hoc and Smart Systems (MASS)},
+      pages={357--363},
+      year={2024},
+      organization={IEEE}
+    }
+
+- key: li2025twist
+  title: "Twist: Text-encoder weight-editing for inserting secret trojans in text-to-image models"
+  site_title: "TWIST: Text-encoder Weight-editing for Inserting Secret Trojans in Text-to-Image Models"
+  bibtex: |
+    @inproceedings{li2025twist,
+      title={Twist: Text-encoder weight-editing for inserting secret trojans in text-to-image models},
+      author={Li, Xindi and Liu, Zhe and Zhang, Tong and Chen, Jiahao and Li, Qingming and Li, Jinbao and Ji, Shouling},
+      booktitle={Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)},
+      pages={11025--11041},
+      year={2025}
+    }
+
+- key: lin2026sope
+  title: "SOPE: Situation-Aware and Statistically Indistinguishable Privacy Exfiltration for MCP-enabled Agents"
+  site_title: "SOPE: Situation-Aware and Statistically Indistinguishable Privacy Exfiltration for MCP-enabled Agents"
+  bibtex: |
+    @inproceedings{lin2026sope,
+      title={SOPE: Situation-Aware and Statistically Indistinguishable Privacy Exfiltration for MCP-enabled Agents},
+      author={Lin, Ruixiao and Li, Qingming and Chen, Jiahao and Zhou, Chunyi and Ji, Shouling},
+      booktitle={Forty-third International Conference on Machine Learning},
+      year={2026}
+    }
+
+- key: pu2025facial
+  title: "Facial data minimization: Shallow model as your privacy filter"
+  site_title: "Facial data minimization: Shallow model as your privacy filter"
+  bibtex: |
+    @article{pu2025facial,
+      title={Facial data minimization: Shallow model as your privacy filter},
+      author={Pu, Yuwen and Chen, Jiahao and Pan, Jiayu and Yan, Diqun and Zhang, Xuhong and Ji, Shouling},
+      journal={IEEE Transactions on Dependable and Secure Computing},
+      volume={22},
+      number={5},
+      pages={5186--5202},
+      year={2025},
+      publisher={IEEE}
+    }
+
+- key: pu2025mellivora
+  title: "Mellivora Capensis: A Backdoor-Free Training Framework on the Poisoned Dataset without Auxiliary Data"
+  site_title: "Mellivora Capensis: A Backdoor-Free Training Framework on the Poisoned Dataset without Auxiliary Data"
+  bibtex: |
+    @article{pu2025mellivora,
+      title={Mellivora Capensis: A Backdoor-Free Training Framework on the Poisoned Dataset without Auxiliary Data},
+      author={Pu, Yuwen and Chen, Jiahao and Zhou, Chunyi and Feng, Zhou and Li, Qingming and Hu, Chunqiang and Ji, Shouling},
+      journal={IEEE Transactions on Dependable and Secure Computing},
+      year={2025},
+      publisher={IEEE}
+    }
+
+- key: chen2024rethinking
+  title: "Rethinking the vulnerabilities of face recognition systems: From a practical perspective"
+  site_title: "Rethinking the Vulnerabilities of Face Recognition Systems:From a Practical Perspective"
+  bibtex: |
+    @article{chen2024rethinking,
+      title={Rethinking the vulnerabilities of face recognition systems: From a practical perspective},
+      author={Chen, Jiahao and Shen, Zhiqiang and Pu, Yuwen and Zhou, Chunyi and Li, Changjiang and Li, Jiliang and Wang, Ting and Ji, Shouling},
+      journal={arXiv preprint arXiv:2405.12786},
+      year={2024}
+    }
+
+- key: chen2025enhancing
+  title: "Enhancing adversarial transferability with adversarial weight tuning"
+  site_title: "Enhancing Adversarial Transferability with Adversarial Weight Tuning"
+  bibtex: |
+    @inproceedings{chen2025enhancing,
+      title={Enhancing adversarial transferability with adversarial weight tuning},
+      author={Chen, Jiahao and Feng, Zhou and Zeng, Rui and Pu, Yuwen and Zhou, Chunyi and Jiang, Yi and Gan, Yuyou and Li, Jinbao and Ji, Shouling},
+      booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
+      volume={39},
+      number={2},
+      pages={2061--2069},
+      year={2025}
     }

@@ -9,7 +9,8 @@
 
   var byTitle = {};
   (window.BIBTEX_ENTRIES || []).forEach(function (entry) {
-    if (entry && entry.title && entry.bibtex) byTitle[norm(entry.title)] = entry.bibtex;
+    var key = entry && (entry.site_title || entry.title);
+    if (key && entry.bibtex) byTitle[norm(key)] = entry.bibtex;
   });
 
   function copyText(text) {
